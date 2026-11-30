@@ -13,6 +13,7 @@ $categorias = $producto->categorias();
 <head>
     <meta charset="UTF-8">
     <title><?= $id ? "Actualizar" : "Insertar" ?> producto</title>
+    <link rel="stylesheet" href="diseno.css">
 </head>
 <body>
     <h1><?= $id ? "Actualizar" : "Insertar" ?> producto</h1>

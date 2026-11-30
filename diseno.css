@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(253, 253, 253);/*recuerda siempre lleva commillas*/
+    background-position: center;
+    background-attachment: fixed;/*queda fija no se mueve a un que bajes la pagina y asi*/
+    background-repeat: no-repeat;/*evita que se repita*/
+    background-size: cover;/*estira la imagen para que ocupe todo*/
+    text-align: center;
+
+}
+
+h1{
+    font-family:cursive;
+    font-size: 50px;
+    text-align: center;
+}
