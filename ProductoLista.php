@@ -9,7 +9,7 @@ $lista = $producto->listar();
 <head>
     <meta charset="UTF-8">
     <title>Lista de productos</title>
-    <link rel="stylesheet" href="diseno.css">
+    <link rel="stylesheet" href="styless.css">
     <style>
         table { border-collapse: collapse; }
         th, td { border: 1px solid #333; padding: 8px; text-align: center; }
@@ -61,6 +61,6 @@ $lista = $producto->listar();
     <br><button onclick="window.location.href='ProductoInsertar.php'">Volver a insertar un producto</button>
     <br>
     <br>
-    <button onclick="window.location.href='../PrincipalVista.php'">Volver al menú principal</button>
+    <button onclick="window.location.href='index.php'">Volver</button>
 </body>
 </html>
