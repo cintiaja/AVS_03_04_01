@@ -1,5 +1,6 @@
 body{
-    background-color: rgb(253, 253, 253);/*recuerda siempre lleva commillas*/
+    /*background-color: #2a4e6d;*/
+    background-image:url("fotos/fondop.jpeg"); /*recuerda siempre lleva commillas*/
     background-position: center;
     background-attachment: fixed;/*queda fija no se mueve a un que bajes la pagina y asi*/
     background-repeat: no-repeat;/*evita que se repita*/
@@ -9,7 +10,21 @@ body{
 }
 
 h1{
-    font-family:cursive;
+    font-family:fantasy;
     font-size: 50px;
     text-align: center;
+}
+@media screen and (max-width: 600px) {
+    body {
+        background-image: url("fotos/Fondo.jpg");
+        background-size: cover;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+    
+.contenedor{
+    padding-top: 20px;
+}
 }

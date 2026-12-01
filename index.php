@@ -8,10 +8,10 @@
 <body>
     <h1>Gestión de productos</h1>
     <ul>
-        <a href="productoInsertar.php">Insertar producto</a>
+        <button onclick="window.location.href='ProductoInsertar.php'">Insertar producto</button>
         <br>
         <br>
-        <a href="productoLista.php">Ver, actualizar o borrar productos</a>
+        <button onclick="window.location.href='ProductoLista.php'">Ver lista de productos</button>
     </ul>
 </body>
 </html>

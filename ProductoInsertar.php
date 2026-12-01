@@ -57,5 +57,11 @@ $categorias = $producto->categorias();
         <button type="submit"><?= $id ? "Actualizar" : "Guardar" ?></button>
         <a href="index.php">Volver al menú</a>
     </form>
+        <br>
+    <br>
+    <button onclick="window.location.href='ProductoLista.php'">Ver lista de productos</button>
+    <br>
+    <br>
+    <button onclick="window.location.href='../PrincipalVista.php'">Volver al menú principal</button>
 </body>
 </html>
